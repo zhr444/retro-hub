@@ -3,30 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Retro Game Hub — macOS Liquid Glass</title>
+  <title>Retro Game Hub — Obsidian Bento Arcade</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Russo+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Russo+One&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="ambient-bg">
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="aurora-beam"></div>
     <div class="ambient-orb orb-1"></div>
     <div class="ambient-orb orb-2"></div>
   </div>
 
   <div class="app-shell">
-    <!-- Header -->
+    <!-- Floating Dock Header -->
     <header class="glass-panel hub-header">
       <div class="brand-group" id="brandHomeBtn">
         <div class="brand-logo">🕹️</div>
         <div>
           <div class="brand-title">Retro Game Hub</div>
-          <div class="brand-sub" data-i18n="subtitle">macOS Liquid Glass Edition</div>
+          <div class="brand-sub" data-i18n="subtitle">Obsidian Bento • 10 ретро-игр</div>
         </div>
       </div>
 
       <div class="clock-widget">
+        <span class="clock-dot"></span>
         <span id="clockTime">00:00:00</span>
         <span class="clock-date" id="clockDate">--.--.----</span>
       </div>
@@ -54,20 +57,27 @@
 
     <!-- Hub View -->
     <main class="hub-view" id="hubView">
-      <section class="glass-panel hub-toolbar">
-        <div class="filter-pills">
-          <button class="pill-btn active" data-filter="all" data-i18n="filterAll">Все игры (9)</button>
-          <button class="pill-btn" data-filter="fav" data-i18n="filterFav">Избранное ⭐</button>
-          <button class="pill-btn" data-filter="arcade" data-i18n="filterArcade">Аркады</button>
-          <button class="pill-btn" data-filter="board" data-i18n="filterBoard">Настольные</button>
+      <!-- Redesigned Bento Hero + Toolbar -->
+      <section class="glass-panel hub-hero">
+        <div class="hero-copy">
+          <span class="hero-kicker">ARCADE COCKPIT • 10 IN 1</span>
+          <h1 class="hero-heading">Retro Game Hub</h1>
         </div>
-        <div class="search-box">
-          <span>🔍</span>
-          <input type="text" id="gameSearch" data-i18n-placeholder="searchPlaceholder" placeholder="Поиск игры..." />
+        <div class="hub-toolbar">
+          <div class="filter-pills">
+            <button class="pill-btn active" data-filter="all" data-i18n="filterAll">Все игры (10)</button>
+            <button class="pill-btn" data-filter="fav" data-i18n="filterFav">Избранное ⭐</button>
+            <button class="pill-btn" data-filter="arcade" data-i18n="filterArcade">Аркады</button>
+            <button class="pill-btn" data-filter="board" data-i18n="filterBoard">Настольные</button>
+          </div>
+          <div class="search-box">
+            <span>🔍</span>
+            <input type="text" id="gameSearch" data-i18n-placeholder="searchPlaceholder" placeholder="Поиск игры..." />
+          </div>
         </div>
       </section>
 
-      <section class="games-grid" id="gamesGrid" style="margin-top: 16px;"></section>
+      <section class="games-grid" id="gamesGrid"></section>
     </main>
 
     <!-- Game Stage View -->

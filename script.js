@@ -16,8 +16,8 @@ const LANGS = [
 
 const translations = {
   ru: {
-    subtitle: 'macOS Liquid Glass • 9 ретро-игр',
-    filterAll: 'Все игры (9)', filterFav: 'Избранное ⭐', filterArcade: 'Аркады', filterBoard: 'Настольные',
+    subtitle: 'Obsidian Bento • 10 ретро-игр',
+    filterAll: 'Все игры (10)', filterFav: 'Избранное ⭐', filterArcade: 'Аркады', filterBoard: 'Настольные',
     searchPlaceholder: 'Поиск игры...', backToHub: 'В хаб', play: 'Играть',
     leaderboardTitle: '🏆 Таблица рекордов', resetScores: 'Сбросить рекорды', noScores: 'Пока нет рекордов. Сыграйте партию!',
     newGame: 'Новая игра', score: 'Счёт', level: 'Уровень', wins: 'Побед', losses: 'Поражений', draws: 'Ничьих',
@@ -47,11 +47,12 @@ const translations = {
     r_solitaire: 'Клик выбирает карту, повторный клик переносит. Двойной клик отправляет карту в Дом.',
     r_tanks: 'Защитите орла внизу и уничтожьте вражеские танки. Стрелки/WASD + Пробел для выстрела.',
     r_lotto: 'Бочонки 1–90 выпадают из мешочка. Закрывайте числа в билете 3×9 быстрее ботов!',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Файтинг: 4 бойца, 3 арены, комбо, X-Ray и Fatality.', r_mortalkombat: 'P1: WASD движение, F/G удары, S+F апперкот, S+G подсечка, H блок, R/T спецприёмы, Y X-Ray/Fatality. P2: Стрелки + J/K/L/U/I/O.', mk_roster: 'Бойцы', mk_start: '🔥 В БОЙ!', mk_1p: '1P vs ИИ', mk_2p: '2 Игрока', mk_practice: 'Тренировка', mk_pit: 'Мост Ямы', mk_temple: 'Храм Богов', mk_nether: 'Преисподняя', mk_punch: '👊 Рука', mk_kick: '🦶 Нога', mk_block: '🛡️ Блок', mk_s1: '⚡ Спец 1', mk_s2: '🔥 Спец 2', mk_xray: '💀 X-RAY', mk_ready: 'Готовность к бою! WASD + F/G/H/R/T/Y или кнопки ниже.', mk_pick1: 'Игрок 1', mk_pick2: 'Соперник'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Файтинг: 4 бойца, 3 арены, комбо, X-Ray и Fatality.', r_mortalkombat: 'P1: WASD движение, F/G удары, S+F апперкот, S+G подсечка, H блок, R/T спецприёмы, Y X-Ray/Fatality. P2: Стрелки + J/K/L/U/I/O.', mk_roster: 'Бойцы', mk_start: '🔥 В БОЙ!', mk_1p: '1P vs ИИ', mk_2p: '2 Игрока', mk_practice: 'Тренировка', mk_pit: 'Мост Ямы', mk_temple: 'Храм Богов', mk_nether: 'Преисподняя', mk_punch: '👊 Рука', mk_kick: '🦶 Нога', mk_block: '🛡️ Блок', mk_s1: '⚡ Спец 1', mk_s2: '🔥 Спец 2', mk_xray: '💀 X-RAY', mk_ready: 'Готовность к бою! WASD + F/G/H/R/T/Y или кнопки ниже.', mk_pick1: 'Игрок 1', mk_pick2: 'Соперник',
+    g_roulette: 'Русская Рулетка', d_roulette: '6-зарядный барабан, 1–5 патронов, режимы Solo / ИИ Дилер / 2P и живой расчёт риска.', r_roulette: 'Выберите число патронов (1–5) и режим. Крутите барабан или спускайте курок — пустая камора даёт серию, боевой патрон завершает раунд.', rr_solo: 'Одиночный', rr_bot: 'Против Дилера (ИИ)', rr_pvp: '2 Игрока', rr_bullets: 'Патронов', rr_risk: 'Риск выстрела', rr_spin: '🔄 Крутить барабан', rr_fire: '💥 Спустить курок', rr_ready: 'Барабан заряжен. Крутите или стреляйте.', rr_safe: 'Щелчок! Камора пуста — вы выжили!', rr_boom: 'ВЫСТРЕЛ! Боевой патрон!', rr_clear: 'Все пустые каморы пройдены! Победа!', rr_log: 'Журнал событий', rr_pin: 'БОЁК', rr_streak: 'Серия', rr_best: 'Рекорд'
   },
   en: {
-    subtitle: 'macOS Liquid Glass • 9 Retro Games',
-    filterAll: 'All Games (9)', filterFav: 'Favorites ⭐', filterArcade: 'Arcade', filterBoard: 'Board & Cards',
+    subtitle: 'Obsidian Bento • 10 Retro Games',
+    filterAll: 'All Games (10)', filterFav: 'Favorites ⭐', filterArcade: 'Arcade', filterBoard: 'Board & Cards',
     searchPlaceholder: 'Search games...', backToHub: 'Back to Hub', play: 'Play',
     leaderboardTitle: '🏆 Leaderboard', resetScores: 'Reset Scores', noScores: 'No high scores yet. Play a round!',
     newGame: 'New Game', score: 'Score', level: 'Level', wins: 'Wins', losses: 'Losses', draws: 'Draws',
@@ -81,11 +82,12 @@ const translations = {
     r_solitaire: 'Click to select/move cards. Double-click sends an eligible card to Home.',
     r_tanks: 'Protect the eagle base and destroy enemy tanks. Arrows/WASD + Space to shoot.',
     r_lotto: 'Numbers 1–90 are drawn sequentially. Complete your 3×9 ticket before the bots!',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: '2D Fighter: 4 fighters, 3 arenas, combos, X-Ray & Fatality.', r_mortalkombat: 'P1: WASD move, F/G punch/kick, S+F uppercut, S+G sweep, H block, R/T specials, Y X-Ray/Fatality. P2: Arrows + J/K/L/U/I/O.', mk_roster: 'Fighters', mk_start: '🔥 FIGHT!', mk_1p: '1P vs AI', mk_2p: '2 Players', mk_practice: 'Practice', mk_pit: 'The Pit', mk_temple: 'Elder Temple', mk_nether: 'Netherrealm', mk_punch: '👊 Punch', mk_kick: '🦶 Kick', mk_block: '🛡️ Block', mk_s1: '⚡ Spec 1', mk_s2: '🔥 Spec 2', mk_xray: '💀 X-RAY', mk_ready: 'Ready to fight! Use WASD + F/G/H/R/T/Y or buttons below.', mk_pick1: 'Player 1', mk_pick2: 'Opponent'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: '2D Fighter: 4 fighters, 3 arenas, combos, X-Ray & Fatality.', r_mortalkombat: 'P1: WASD move, F/G punch/kick, S+F uppercut, S+G sweep, H block, R/T specials, Y X-Ray/Fatality. P2: Arrows + J/K/L/U/I/O.', mk_roster: 'Fighters', mk_start: '🔥 FIGHT!', mk_1p: '1P vs AI', mk_2p: '2 Players', mk_practice: 'Practice', mk_pit: 'The Pit', mk_temple: 'Elder Temple', mk_nether: 'Netherrealm', mk_punch: '👊 Punch', mk_kick: '🦶 Kick', mk_block: '🛡️ Block', mk_s1: '⚡ Spec 1', mk_s2: '🔥 Spec 2', mk_xray: '💀 X-RAY', mk_ready: 'Ready to fight! Use WASD + F/G/H/R/T/Y or buttons below.', mk_pick1: 'Player 1', mk_pick2: 'Opponent',
+    g_roulette: 'Russian Roulette', d_roulette: '6-chamber revolver, 1–5 bullets, Solo / AI Dealer / 2P modes & live risk meter.', r_roulette: 'Choose 1–5 bullets and a mode. Spin the cylinder or pull the trigger — empty chambers build your streak, live rounds end the round.', rr_solo: 'Solo', rr_bot: 'vs Dealer (AI)', rr_pvp: '2 Players', rr_bullets: 'Bullets', rr_risk: 'Shot Risk', rr_spin: '🔄 Spin Cylinder', rr_fire: '💥 Pull Trigger', rr_ready: 'Cylinder loaded. Spin or pull the trigger.', rr_safe: 'Click! Empty chamber — you survived!', rr_boom: 'BANG! Live round fired!', rr_clear: 'All safe chambers cleared! Victory!', rr_log: 'Action Log', rr_pin: 'PIN', rr_streak: 'Streak', rr_best: 'Best'
   },
   es: {
-    subtitle: 'macOS Liquid Glass • 9 Juegos Retro',
-    filterAll: 'Todos (9)', filterFav: 'Favoritos ⭐', filterArcade: 'Arcade', filterBoard: 'Mesa',
+    subtitle: 'Obsidian Bento • 10 Juegos Retro',
+    filterAll: 'Todos (10)', filterFav: 'Favoritos ⭐', filterArcade: 'Arcade', filterBoard: 'Mesa',
     searchPlaceholder: 'Buscar juego...', backToHub: 'Al Hub', play: 'Jugar',
     leaderboardTitle: '🏆 Clasificación', resetScores: 'Reiniciar', noScores: 'Sin récords aún.',
     newGame: 'Nuevo juego', score: 'Puntos', level: 'Nivel', wins: 'Victorias', losses: 'Derrotas', draws: 'Empates',
@@ -111,11 +113,12 @@ const translations = {
     r_minesweeper: 'Abre las casillas seguras.', r_snake: 'Usa flechas o WASD.',
     r_tetris: 'Flechas mueven, ↑ rota, Espacio cae.', r_solitaire: 'Clic para mover, doble clic a Casa.',
     r_tanks: 'Protege el águila y dispara con Espacio.', r_lotto: 'Marca los números 1–90 antes que los bots.',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Lucha 2D: 4 luchadores, 3 arenas, combos, X-Ray y Fatality.', r_mortalkombat: 'P1: WASD mover, F/G golpes, S+F gancho, H bloqueo, R/T especiales, Y X-Ray/Fatality.', mk_roster: 'Luchadores', mk_start: '🔥 ¡LUCHAR!', mk_1p: '1P vs IA', mk_2p: '2 Jugadores', mk_practice: 'Práctica', mk_pit: 'El Pozo', mk_temple: 'Templo', mk_nether: 'Inframundo', mk_punch: '👊 Puño', mk_kick: '🦶 Patada', mk_block: '🛡️ Bloqueo', mk_s1: '⚡ Esp 1', mk_s2: '🔥 Esp 2', mk_xray: '💀 X-RAY', mk_ready: '¡Listo para luchar! Usa WASD + F/G/H/R/T/Y o los botones.', mk_pick1: 'Jugador 1', mk_pick2: 'Rival'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Lucha 2D: 4 luchadores, 3 arenas, combos, X-Ray y Fatality.', r_mortalkombat: 'P1: WASD mover, F/G golpes, S+F gancho, H bloqueo, R/T especiales, Y X-Ray/Fatality.', mk_roster: 'Luchadores', mk_start: '🔥 ¡LUCHAR!', mk_1p: '1P vs IA', mk_2p: '2 Jugadores', mk_practice: 'Práctica', mk_pit: 'El Pozo', mk_temple: 'Templo', mk_nether: 'Inframundo', mk_punch: '👊 Puño', mk_kick: '🦶 Patada', mk_block: '🛡️ Bloqueo', mk_s1: '⚡ Esp 1', mk_s2: '🔥 Esp 2', mk_xray: '💀 X-RAY', mk_ready: '¡Listo para luchar! Usa WASD + F/G/H/R/T/Y o los botones.', mk_pick1: 'Jugador 1', mk_pick2: 'Rival',
+    g_roulette: 'Ruleta Rusa', d_roulette: 'Tambor de 6 recámaras, 1–5 balas, Solo / Crupier IA / 2P y medidor de riesgo.', r_roulette: 'Elige 1–5 balas y modo. Gira el tambor o aprieta el gatillo.', rr_solo: 'Solitario', rr_bot: 'vs Crupier (IA)', rr_pvp: '2 Jugadores', rr_bullets: 'Balas', rr_risk: 'Riesgo', rr_spin: '🔄 Girar tambor', rr_fire: '💥 Disparar', rr_ready: 'Tambor cargado. Gira o dispara.', rr_safe: '¡Clic! Recámara vacía.', rr_boom: '¡BANG! Bala real.', rr_clear: '¡Todas las vacías superadas!', rr_log: 'Registro', rr_pin: 'PERCUTOR', rr_streak: 'Racha', rr_best: 'Récord'
   },
   fr: {
-    subtitle: 'macOS Liquid Glass • 9 Jeux Rétro',
-    filterAll: 'Tous (9)', filterFav: 'Favoris ⭐', filterArcade: 'Arcade', filterBoard: 'Plateau',
+    subtitle: 'Obsidian Bento • 10 Jeux Rétro',
+    filterAll: 'Tous (10)', filterFav: 'Favoris ⭐', filterArcade: 'Arcade', filterBoard: 'Plateau',
     searchPlaceholder: 'Rechercher...', backToHub: 'Accueil', play: 'Jouer',
     leaderboardTitle: '🏆 Classement', resetScores: 'Réinitialiser', noScores: 'Aucun score.',
     newGame: 'Nouvelle partie', score: 'Score', level: 'Niveau', wins: 'Victoires', losses: 'Défaites', draws: 'Nuls',
@@ -140,11 +143,12 @@ const translations = {
     r_tictactoe: 'Alignez 3 symboles.', r_rps: 'Règles classiques.', r_minesweeper: 'Évitez les mines.',
     r_snake: 'Flèches ou WASD.', r_tetris: 'Flèches + Espace.', r_solitaire: 'Clic pour déplacer.',
     r_tanks: 'Protégez l’aigle, Espace pour tirer.', r_lotto: 'Complétez votre grille 3×9 avant les bots.',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Combat 2D : 4 combattants, 3 arènes, combos, X-Ray et Fatality.', r_mortalkombat: 'J1 : WASD bouger, F/G coups, S+F uppercut, H garde, R/T spéciaux, Y X-Ray/Fatality.', mk_roster: 'Combattants', mk_start: '🔥 COMBATTRE !', mk_1p: '1J vs IA', mk_2p: '2 Joueurs', mk_practice: 'Entraînement', mk_pit: 'La Fosse', mk_temple: 'Temple', mk_nether: 'Nether', mk_punch: '👊 Poing', mk_kick: '🦶 Pied', mk_block: '🛡️ Garde', mk_s1: '⚡ Spéc 1', mk_s2: '🔥 Spéc 2', mk_xray: '💀 X-RAY', mk_ready: 'Prêt au combat ! WASD + F/G/H/R/T/Y ou boutons ci-dessous.', mk_pick1: 'Joueur 1', mk_pick2: 'Adversaire'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Combat 2D : 4 combattants, 3 arènes, combos, X-Ray et Fatality.', r_mortalkombat: 'J1 : WASD bouger, F/G coups, S+F uppercut, H garde, R/T spéciaux, Y X-Ray/Fatality.', mk_roster: 'Combattants', mk_start: '🔥 COMBATTRE !', mk_1p: '1J vs IA', mk_2p: '2 Joueurs', mk_practice: 'Entraînement', mk_pit: 'La Fosse', mk_temple: 'Temple', mk_nether: 'Nether', mk_punch: '👊 Poing', mk_kick: '🦶 Pied', mk_block: '🛡️ Garde', mk_s1: '⚡ Spéc 1', mk_s2: '🔥 Spéc 2', mk_xray: '💀 X-RAY', mk_ready: 'Prêt au combat ! WASD + F/G/H/R/T/Y ou boutons ci-dessous.', mk_pick1: 'Joueur 1', mk_pick2: 'Adversaire',
+    g_roulette: 'Roulette Russe', d_roulette: 'Barillet 6 coups, 1–5 balles, Solo / Croupier IA / 2J et jauge de risque.', r_roulette: 'Choisissez 1–5 balles et un mode. Tournez le barillet ou appuyez sur la détente.', rr_solo: 'Solo', rr_bot: 'vs Croupier (IA)', rr_pvp: '2 Joueurs', rr_bullets: 'Balles', rr_risk: 'Risque', rr_spin: '🔄 Tourner', rr_fire: '💥 Tirer', rr_ready: 'Barillet chargé. Tournez ou tirez.', rr_safe: 'Clic ! Chambre vide.', rr_boom: 'BANG ! Balle réelle.', rr_clear: 'Toutes les chambres vides passées !', rr_log: 'Journal', rr_pin: 'PERCUTEUR', rr_streak: 'Série', rr_best: 'Record'
   },
   'zh-CN': {
-    subtitle: 'macOS 液态玻璃 • 9款复古游戏',
-    filterAll: '全部游戏 (9)', filterFav: '收藏 ⭐', filterArcade: '街机', filterBoard: '桌面棋牌',
+    subtitle: 'Obsidian Bento • 10款复古游戏',
+    filterAll: '全部游戏 (10)', filterFav: '收藏 ⭐', filterArcade: '街机', filterBoard: '桌面棋牌',
     searchPlaceholder: '搜索游戏...', backToHub: '返回大厅', play: '开始',
     leaderboardTitle: '🏆 排行榜', resetScores: '重置记录', noScores: '暂无记录',
     newGame: '新游戏', score: '得分', level: '关卡', wins: '胜', losses: '负', draws: '平',
@@ -165,11 +169,12 @@ const translations = {
     r_tictactoe: '连成三子即胜。', r_rps: '石头胜剪刀，剪刀胜布，布胜石头。', r_minesweeper: '避开地雷。',
     r_snake: '方向键或WASD移动。', r_tetris: '方向键移动，空格硬降。', r_solitaire: '点击移动，双击归位。',
     r_tanks: '保护基地，空格射击。', r_lotto: '比机器人更快填满3×9卡片！',
-    g_mortalkombat: '真人快打', d_mortalkombat: '2D格斗：4名战士、3个场地、连招、X-Ray与终结技。', r_mortalkombat: '1P：WASD移动，F/G拳脚，S+F上勾拳，H防御，R/T必杀，Y X-Ray/终结技。', mk_roster: '角色', mk_start: '🔥 开战！', mk_1p: '1P vs AI', mk_2p: '双人', mk_practice: '训练', mk_pit: '深渊桥', mk_temple: '古神殿', mk_nether: '地狱界', mk_punch: '👊 拳', mk_kick: '🦶 脚', mk_block: '🛡️ 防', mk_s1: '⚡ 必杀1', mk_s2: '🔥 必杀2', mk_xray: '💀 X-RAY', mk_ready: '准备战斗！使用 WASD + F/G/H/R/T/Y 或屏幕按键。', mk_pick1: '玩家 1', mk_pick2: '对手'
+    g_mortalkombat: '真人快打', d_mortalkombat: '2D格斗：4名战士、3个场地、连招、X-Ray与终结技。', r_mortalkombat: '1P：WASD移动，F/G拳脚，S+F上勾拳，H防御，R/T必杀，Y X-Ray/终结技。', mk_roster: '角色', mk_start: '🔥 开战！', mk_1p: '1P vs AI', mk_2p: '双人', mk_practice: '训练', mk_pit: '深渊桥', mk_temple: '古神殿', mk_nether: '地狱界', mk_punch: '👊 拳', mk_kick: '🦶 脚', mk_block: '🛡️ 防', mk_s1: '⚡ 必杀1', mk_s2: '🔥 必杀2', mk_xray: '💀 X-RAY', mk_ready: '准备战斗！使用 WASD + F/G/H/R/T/Y 或屏幕按键。', mk_pick1: '玩家 1', mk_pick2: '对手',
+    g_roulette: '俄罗斯轮盘', d_roulette: '六发左轮弹巢、1–5发子弹、单人/AI庄家/双人模式与实时风险条。', r_roulette: '选择1–5发子弹与模式，旋转弹巢或扣动扳机。', rr_solo: '单人', rr_bot: '对战AI庄家', rr_pvp: '双人', rr_bullets: '子弹数', rr_risk: '当前风险', rr_spin: '🔄 旋转弹巢', rr_fire: '💥 扣动扳机', rr_ready: '弹巢已装填，旋转或开火。', rr_safe: '咔哒！空弹仓，幸存！', rr_boom: '砰！实弹击发！', rr_clear: '所有空仓已通关！胜利！', rr_log: '事件日志', rr_pin: '击针', rr_streak: '连胜', rr_best: '最佳'
   },
   'zh-TW': {
-    subtitle: 'macOS 液態玻璃 • 9款復古遊戲',
-    filterAll: '全部遊戲 (9)', filterFav: '收藏 ⭐', filterArcade: '街機', filterBoard: '桌面棋牌',
+    subtitle: 'Obsidian Bento • 10款復古遊戲',
+    filterAll: '全部遊戲 (10)', filterFav: '收藏 ⭐', filterArcade: '街機', filterBoard: '桌面棋牌',
     searchPlaceholder: '搜尋遊戲...', backToHub: '返回大廳', play: '開始',
     leaderboardTitle: '🏆 排行榜', resetScores: '重置紀錄', noScores: '尚無紀錄',
     newGame: '新遊戲', score: '得分', level: '關卡', wins: '勝', losses: '負', draws: '平',
@@ -190,11 +195,12 @@ const translations = {
     r_tictactoe: '連成三子即勝。', r_rps: '經典規則。', r_minesweeper: '避開地雷。',
     r_snake: '方向鍵或WASD。', r_tetris: '方向鍵與空白鍵。', r_solitaire: '點擊移動，雙擊歸位。',
     r_tanks: '保護老鷹，空白鍵射擊。', r_lotto: '比機器人更快完成3×9卡片！',
-    g_mortalkombat: '真人快打', d_mortalkombat: '2D格鬥：4名戰士、3個場地、連招、X-Ray與終結技。', r_mortalkombat: '1P：WASD移動，F/G拳腳，S+F上勾拳，H防禦，R/T必殺，Y X-Ray/終結技。', mk_roster: '角色', mk_start: '🔥 開戰！', mk_1p: '1P vs AI', mk_2p: '雙人', mk_practice: '訓練', mk_pit: '深淵橋', mk_temple: '古神殿', mk_nether: '地獄界', mk_punch: '👊 拳', mk_kick: '🦶 腳', mk_block: '🛡️ 防', mk_s1: '⚡ 必殺1', mk_s2: '🔥 必殺2', mk_xray: '💀 X-RAY', mk_ready: '準備戰鬥！使用 WASD + F/G/H/R/T/Y 或螢幕按鍵。', mk_pick1: '玩家 1', mk_pick2: '對手'
+    g_mortalkombat: '真人快打', d_mortalkombat: '2D格鬥：4名戰士、3個場地、連招、X-Ray與終結技。', r_mortalkombat: '1P：WASD移動，F/G拳腳，S+F上勾拳，H防禦，R/T必殺，Y X-Ray/終結技。', mk_roster: '角色', mk_start: '🔥 開戰！', mk_1p: '1P vs AI', mk_2p: '雙人', mk_practice: '訓練', mk_pit: '深淵橋', mk_temple: '古神殿', mk_nether: '地獄界', mk_punch: '👊 拳', mk_kick: '🦶 腳', mk_block: '🛡️ 防', mk_s1: '⚡ 必殺1', mk_s2: '🔥 必殺2', mk_xray: '💀 X-RAY', mk_ready: '準備戰鬥！使用 WASD + F/G/H/R/T/Y 或螢幕按鍵。', mk_pick1: '玩家 1', mk_pick2: '對手',
+    g_roulette: '俄羅斯輪盤', d_roulette: '六發左輪彈巢、1–5發子彈、單人/AI莊家/雙人模式與即時風險條。', r_roulette: '選擇1–5發子彈與模式，旋轉彈巢或扣動扳機。', rr_solo: '單人', rr_bot: '對戰AI莊家', rr_pvp: '雙人', rr_bullets: '子彈數', rr_risk: '目前風險', rr_spin: '🔄 旋轉彈巢', rr_fire: '💥 扣動扳機', rr_ready: '彈巢已裝填，旋轉或開火。', rr_safe: '喀噠！空彈倉，倖存！', rr_boom: '砰！實彈擊發！', rr_clear: '所有空倉已通關！勝利！', rr_log: '事件日誌', rr_pin: '擊針', rr_streak: '連勝', rr_best: '最佳'
   },
   kk: {
-    subtitle: 'macOS Liquid Glass • 9 ретро ойын',
-    filterAll: 'Барлығы (9)', filterFav: 'Таңдаулы ⭐', filterArcade: 'Аркада', filterBoard: 'Үстел',
+    subtitle: 'Obsidian Bento • 10 ретро ойын',
+    filterAll: 'Барлығы (10)', filterFav: 'Таңдаулы ⭐', filterArcade: 'Аркада', filterBoard: 'Үстел',
     searchPlaceholder: 'Ойын іздеу...', backToHub: 'Хабқа', play: 'Ойнау',
     leaderboardTitle: '🏆 Рекордтар', resetScores: 'Тазалау', noScores: 'Рекордтар жоқ.',
     newGame: 'Жаңа ойын', score: 'Ұпай', level: 'Деңгей', wins: 'Жеңіс', losses: 'Жеңіліс', draws: 'Тең',
@@ -215,11 +221,12 @@ const translations = {
     r_tictactoe: 'Қатарға 3 белгі жинаңыз.', r_rps: 'Классикалық ереже.', r_minesweeper: 'Миналарды айналып өтіңіз.',
     r_snake: 'Көрсеткілер немесе WASD.', r_tetris: 'Көрсеткілер + Бос орын.', r_solitaire: 'Үйге жіберу үшін қос шертіңіз.',
     r_tanks: 'Бүркітті қорғаңыз, ату — Бос орын.', r_lotto: 'Боттардан бұрын 3×9 билетті жабыңыз!',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: '2D файтинг: 4 жауынгер, 3 арена, комбо, X-Ray және Fatality.', r_mortalkombat: 'P1: WASD қозғалыс, F/G соққы, S+F апперкот, H блок, R/T арнайы, Y X-Ray/Fatality.', mk_roster: 'Жауынгерлер', mk_start: '🔥 ҰРЫСҚА!', mk_1p: '1P vs ЖИ', mk_2p: '2 Ойыншы', mk_practice: 'Жаттығу', mk_pit: 'Шұңқыр көпірі', mk_temple: 'Ғибадатхана', mk_nether: 'Тозақ', mk_punch: '👊 Қол', mk_kick: '🦶 Аяқ', mk_block: '🛡️ Блок', mk_s1: '⚡ Арн. 1', mk_s2: '🔥 Арн. 2', mk_xray: '💀 X-RAY', mk_ready: 'Ұрысқа дайын! WASD + F/G/H/R/T/Y немесе төмендегі батырмалар.', mk_pick1: 'Ойыншы 1', mk_pick2: 'Қарсылас'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: '2D файтинг: 4 жауынгер, 3 арена, комбо, X-Ray және Fatality.', r_mortalkombat: 'P1: WASD қозғалыс, F/G соққы, S+F апперкот, H блок, R/T арнайы, Y X-Ray/Fatality.', mk_roster: 'Жауынгерлер', mk_start: '🔥 ҰРЫСҚА!', mk_1p: '1P vs ЖИ', mk_2p: '2 Ойыншы', mk_practice: 'Жаттығу', mk_pit: 'Шұңқыр көпірі', mk_temple: 'Ғибадатхана', mk_nether: 'Тозақ', mk_punch: '👊 Қол', mk_kick: '🦶 Аяқ', mk_block: '🛡️ Блок', mk_s1: '⚡ Арн. 1', mk_s2: '🔥 Арн. 2', mk_xray: '💀 X-RAY', mk_ready: 'Ұрысқа дайын! WASD + F/G/H/R/T/Y немесе төмендегі батырмалар.', mk_pick1: 'Ойыншы 1', mk_pick2: 'Қарсылас',
+    g_roulette: 'Орыс Рулеткасы', d_roulette: '6 оқтық барабан, 1–5 оқ, Solo / Дилер ЖИ / 2P және тәуекел шкаласы.', r_roulette: '1–5 оқ пен режимді таңдаңыз. Барабанды айналдырыңыз немесе шүріппені басыңыз.', rr_solo: 'Жеке', rr_bot: 'Дилерге қарсы (ЖИ)', rr_pvp: '2 Ойыншы', rr_bullets: 'Оқ саны', rr_risk: 'Атылу қаупі', rr_spin: '🔄 Айналдыру', rr_fire: '💥 Шүріппе', rr_ready: 'Барабан оқталды.', rr_safe: 'Сырт! Ұяшық бос — аман қалдыңыз!', rr_boom: 'АТЫС! Нағыз оқ!', rr_clear: 'Барлық бос ұяшықтар өтілді!', rr_log: 'Журнал', rr_pin: 'СОҚҚЫШ', rr_streak: 'Серия', rr_best: 'Рекорд'
   },
   be: {
-    subtitle: 'macOS Liquid Glass • 9 рэтра-гульняў',
-    filterAll: 'Усе гульні (9)', filterFav: 'Абранае ⭐', filterArcade: 'Аркады', filterBoard: 'Настольныя',
+    subtitle: 'Obsidian Bento • 10 рэтра-гульняў',
+    filterAll: 'Усе гульні (10)', filterFav: 'Абранае ⭐', filterArcade: 'Аркады', filterBoard: 'Настольныя',
     searchPlaceholder: 'Пошук гульні...', backToHub: 'У хаб', play: 'Гуляць',
     leaderboardTitle: '🏆 Рэкорды', resetScores: 'Скінуць', noScores: 'Пакуль няма рэкордаў.',
     newGame: 'Новая гульня', score: 'Лік', level: 'Узровень', wins: 'Перамогі', losses: 'Паразы', draws: 'Нічыі',
@@ -240,11 +247,12 @@ const translations = {
     r_tictactoe: 'Збярыце 3 у шэраг.', r_rps: 'Класічныя правілы.', r_minesweeper: 'Адкрыйце бяспечныя клеткі.',
     r_snake: 'Стрэлкі або WASD.', r_tetris: 'Стрэлкі + Прабел.', r_solitaire: 'Двайны клік адпраўляе ў Дом.',
     r_tanks: 'Абараніце арла, стрэл — Прабел.', r_lotto: 'Закрыйце білет 3×9 хутчэй за ботаў!',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Файтынг: 4 байцы, 3 арэны, комба, X-Ray і Fatality.', r_mortalkombat: 'P1: WASD рух, F/G удары, S+F аперкот, H блок, R/T спецпрыёмы, Y X-Ray/Fatality.', mk_roster: 'Байцы', mk_start: '🔥 У БОЙ!', mk_1p: '1P vs ШІ', mk_2p: '2 Гульцы', mk_practice: 'Трэніроўка', mk_pit: 'Мост Ямы', mk_temple: 'Храм Багоў', mk_nether: 'Пекла', mk_punch: '👊 Рука', mk_kick: '🦶 Нага', mk_block: '🛡️ Блок', mk_s1: '⚡ Спец 1', mk_s2: '🔥 Спец 2', mk_xray: '💀 X-RAY', mk_ready: 'Гатоўнасць да бою! WASD + F/G/H/R/T/Y або кнопкі ніжэй.', mk_pick1: 'Гулец 1', mk_pick2: 'Супернік'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Файтынг: 4 байцы, 3 арэны, комба, X-Ray і Fatality.', r_mortalkombat: 'P1: WASD рух, F/G удары, S+F аперкот, H блок, R/T спецпрыёмы, Y X-Ray/Fatality.', mk_roster: 'Байцы', mk_start: '🔥 У БОЙ!', mk_1p: '1P vs ШІ', mk_2p: '2 Гульцы', mk_practice: 'Трэніроўка', mk_pit: 'Мост Ямы', mk_temple: 'Храм Багоў', mk_nether: 'Пекла', mk_punch: '👊 Рука', mk_kick: '🦶 Нага', mk_block: '🛡️ Блок', mk_s1: '⚡ Спец 1', mk_s2: '🔥 Спец 2', mk_xray: '💀 X-RAY', mk_ready: 'Гатоўнасць да бою! WASD + F/G/H/R/T/Y або кнопкі ніжэй.', mk_pick1: 'Гулец 1', mk_pick2: 'Супернік',
+    g_roulette: 'Руская Рулетка', d_roulette: '6-зарадны барабан, 1–5 патронаў, Solo / Дылер ШІ / 2P і шкала рызыкі.', r_roulette: 'Абярыце 1–5 патронаў і рэжым. Круціце барабан або спускайце курок.', rr_solo: 'Адзіночны', rr_bot: 'Супраць Дылера (ШІ)', rr_pvp: '2 Гульцы', rr_bullets: 'Патронаў', rr_risk: 'Рызыка стрэлу', rr_spin: '🔄 Круціць барабан', rr_fire: '💥 Спусціць курок', rr_ready: 'Барабан зараджаны.', rr_safe: 'Пстрычка! Камора пустая!', rr_boom: 'СТРЭЛ! Баявы патрон!', rr_clear: 'Усе пустыя каморы пройдзены!', rr_log: 'Часопіс', rr_pin: 'БАЁК', rr_streak: 'Серыя', rr_best: 'Рэкорд'
   },
   uk: {
-    subtitle: 'macOS Liquid Glass • 9 ретро-ігор',
-    filterAll: 'Усі ігри (9)', filterFav: 'Обране ⭐', filterArcade: 'Аркади', filterBoard: 'Настільні',
+    subtitle: 'Obsidian Bento • 10 ретро-ігор',
+    filterAll: 'Усі ігри (10)', filterFav: 'Обране ⭐', filterArcade: 'Аркади', filterBoard: 'Настільні',
     searchPlaceholder: 'Пошук гри...', backToHub: 'До хабу', play: 'Грати',
     leaderboardTitle: '🏆 Рекорди', resetScores: 'Скинути', noScores: 'Поки немає рекордів.',
     newGame: 'Нова гра', score: 'Рахунок', level: 'Рівень', wins: 'Перемоги', losses: 'Поразки', draws: 'Нічиї',
@@ -265,11 +273,12 @@ const translations = {
     r_tictactoe: 'Зберіть 3 символи в ряд.', r_rps: 'Класичні правила.', r_minesweeper: 'Відкрийте безпечні клітинки.',
     r_snake: 'Стрілки або WASD.', r_tetris: 'Стрілки + Пробіл.', r_solitaire: 'Подвійний клік відправляє в Дім.',
     r_tanks: 'Захистіть орла, постріл — Пробіл.', r_lotto: 'Закрийте квиток 3×9 швидше за ботів!',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Файтинг: 4 бійці, 3 арени, комбо, X-Ray та Fatality.', r_mortalkombat: 'P1: WASD рух, F/G удари, S+F аперкот, H блок, R/T спецприйоми, Y X-Ray/Fatality.', mk_roster: 'Бійці', mk_start: '🔥 У БІЙ!', mk_1p: '1P vs ШІ', mk_2p: '2 Гравці', mk_practice: 'Тренування', mk_pit: 'Міст Ями', mk_temple: 'Храм Богів', mk_nether: 'Пекло', mk_punch: '👊 Рука', mk_kick: '🦶 Нога', mk_block: '🛡️ Блок', mk_s1: '⚡ Спец 1', mk_s2: '🔥 Спец 2', mk_xray: '💀 X-RAY', mk_ready: 'Готовність до бою! WASD + F/G/H/R/T/Y або кнопки нижче.', mk_pick1: 'Гравець 1', mk_pick2: 'Суперник'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: 'Файтинг: 4 бійці, 3 арени, комбо, X-Ray та Fatality.', r_mortalkombat: 'P1: WASD рух, F/G удари, S+F аперкот, H блок, R/T спецприйоми, Y X-Ray/Fatality.', mk_roster: 'Бійці', mk_start: '🔥 У БІЙ!', mk_1p: '1P vs ШІ', mk_2p: '2 Гравці', mk_practice: 'Тренування', mk_pit: 'Міст Ями', mk_temple: 'Храм Богів', mk_nether: 'Пекло', mk_punch: '👊 Рука', mk_kick: '🦶 Нога', mk_block: '🛡️ Блок', mk_s1: '⚡ Спец 1', mk_s2: '🔥 Спец 2', mk_xray: '💀 X-RAY', mk_ready: 'Готовність до бою! WASD + F/G/H/R/T/Y або кнопки нижче.', mk_pick1: 'Гравець 1', mk_pick2: 'Суперник',
+    g_roulette: 'Російська Рулетка', d_roulette: '6-зарядний барабан, 1–5 набоїв, Solo / Дилер ШІ / 2P та шкала ризику.', r_roulette: 'Оберіть 1–5 набоїв і режим. Крутіть барабан або тисніть на курок.', rr_solo: 'Одиночний', rr_bot: 'Проти Дилера (ШІ)', rr_pvp: '2 Гравці', rr_bullets: 'Набоїв', rr_risk: 'Ризик пострілу', rr_spin: '🔄 Крутити барабан', rr_fire: '💥 Натиснути курок', rr_ready: 'Барабан заряджено.', rr_safe: 'Клацання! Камора порожня!', rr_boom: 'ПОСТРІЛ! Бойовий набій!', rr_clear: 'Усі порожні камори пройдено!', rr_log: 'Журнал', rr_pin: 'БОЙОК', rr_streak: 'Серія', rr_best: 'Рекорд'
   },
   uz: {
-    subtitle: 'macOS Liquid Glass • 9 ta retro oʻyin',
-    filterAll: 'Barcha oʻyinlar (9)', filterFav: 'Sevimli ⭐', filterArcade: 'Arkada', filterBoard: 'Stol oʻyinlari',
+    subtitle: 'Obsidian Bento • 10 ta retro oʻyin',
+    filterAll: 'Barcha oʻyinlar (10)', filterFav: 'Sevimli ⭐', filterArcade: 'Arkada', filterBoard: 'Stol oʻyinlari',
     searchPlaceholder: 'Qidirish...', backToHub: 'Xabga', play: 'Oʻynash',
     leaderboardTitle: '🏆 Rekordlar', resetScores: 'Tozalash', noScores: 'Hali rekordlar yoʻq.',
     newGame: 'Yangi oʻyin', score: 'Hisob', level: 'Bosqich', wins: 'Gʻalaba', losses: 'Magʻlubiyat', draws: 'Durang',
@@ -290,7 +299,8 @@ const translations = {
     r_tictactoe: '3 ta belgini bir qatorga tizing.', r_rps: 'Klassik qoidalar.', r_minesweeper: 'Minalardan saqlaning.',
     r_snake: 'Strelkalar yoki WASD.', r_tetris: 'Strelkalar + Probel.', r_solitaire: 'Uyga yuborish uchun ikki marta bosing.',
     r_tanks: 'Burgutni himoya qiling, otish — Probel.', r_lotto: 'Botlardan tezroq 3×9 biletni yoping!',
-    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: '2D jang: 4 jangchi, 3 arena, kombo, X-Ray va Fatality.', r_mortalkombat: 'P1: WASD harakat, F/G zarba, S+F apperkot, H blok, R/T maxsus, Y X-Ray/Fatality.', mk_roster: 'Jangchilar', mk_start: '🔥 JANGGA!', mk_1p: '1P vs SI', mk_2p: '2 Oʻyinchi', mk_practice: 'Mashq', mk_pit: 'Chuqur koʻprigi', mk_temple: 'Ibodatxona', mk_nether: 'Doʻzax', mk_punch: '👊 Musht', mk_kick: '🦶 Tepki', mk_block: '🛡️ Blok', mk_s1: '⚡ Maxsus 1', mk_s2: '🔥 Maxsus 2', mk_xray: '💀 X-RAY', mk_ready: 'Jangga tayyor! WASD + F/G/H/R/T/Y yoki quyidagi tugmalar.', mk_pick1: 'Oʻyinchi 1', mk_pick2: 'Raqib'
+    g_mortalkombat: 'Mortal Kombat', d_mortalkombat: '2D jang: 4 jangchi, 3 arena, kombo, X-Ray va Fatality.', r_mortalkombat: 'P1: WASD harakat, F/G zarba, S+F apperkot, H blok, R/T maxsus, Y X-Ray/Fatality.', mk_roster: 'Jangchilar', mk_start: '🔥 JANGGA!', mk_1p: '1P vs SI', mk_2p: '2 Oʻyinchi', mk_practice: 'Mashq', mk_pit: 'Chuqur koʻprigi', mk_temple: 'Ibodatxona', mk_nether: 'Doʻzax', mk_punch: '👊 Musht', mk_kick: '🦶 Tepki', mk_block: '🛡️ Blok', mk_s1: '⚡ Maxsus 1', mk_s2: '🔥 Maxsus 2', mk_xray: '💀 X-RAY', mk_ready: 'Jangga tayyor! WASD + F/G/H/R/T/Y yoki quyidagi tugmalar.', mk_pick1: 'Oʻyinchi 1', mk_pick2: 'Raqib',
+    g_roulette: 'Rus Ruletkasi', d_roulette: '6 oʻqli baraban, 1–5 patron, Solo / Diler SI / 2P va xavf koʻrsatkichi.', r_roulette: '1–5 patron va rejimni tanlang. Barabanni aylantiring yoki tepkini bosing.', rr_solo: 'Yakka', rr_bot: 'Dilerga qarshi (SI)', rr_pvp: '2 Oʻyinchi', rr_bullets: 'Patronlar', rr_risk: 'Otish xavfi', rr_spin: '🔄 Aylantirish', rr_fire: '💥 Tepkini bosish', rr_ready: 'Baraban oʻqlandi.', rr_safe: 'Chiq! Boʻsh uyacha — omon qoldingiz!', rr_boom: 'OTISH! Haqiqiy oʻq!', rr_clear: 'Barcha boʻsh uyachalar oʻtildi!', rr_log: 'Jurnal', rr_pin: 'ZARBA', rr_streak: 'Seriya', rr_best: 'Rekord'
   }
 };
 
@@ -368,6 +378,7 @@ const AudioEngine = {
 // 3. STATE, STORAGE, LEADERBOARD & HELPERS
 // =========================================================================
 const GAMES_META = [
+  { id: 'roulette', icon: '🎲', cat: 'board', badge: '6-Chamber' },
   { id: 'mortalkombat', icon: '⚔️', cat: 'arcade', badge: '2D Fighting' },
   { id: 'lotto', icon: '🎱', cat: 'board', badge: '3×9 • 1–90' },
   { id: 'tanks', icon: '🛡️', cat: 'arcade', badge: '1985' },
@@ -554,7 +565,8 @@ function openGame(id) {
     solitaire: initSolitaire,
     tanks: initTanks,
     lotto: initLotto,
-    mortalkombat: initMortalKombat
+    mortalkombat: initMortalKombat,
+    roulette: initRoulette
   };
   if (runners[id]) activeCleanup = runners[id]() || null;
 }
@@ -573,7 +585,7 @@ function initTicTacToe() {
   const ctrl = document.getElementById('stageControls');
   const body = document.getElementById('gameBody');
   let mode = 'hard';
-  let board = Array(9).fill('');
+  let board = Array(10).fill('');
   let turn = 'X';
   let over = false;
   let winLine = [];
@@ -674,7 +686,7 @@ function initTicTacToe() {
   }
 
   function reset() {
-    board = Array(9).fill(''); turn = 'X'; over = false; winLine = [];
+    board = Array(10).fill(''); turn = 'X'; over = false; winLine = [];
     document.getElementById('tttStatus').textContent = mode === '2p' ? t('p1Turn') : t('yourTurn');
     render();
   }
@@ -1546,8 +1558,8 @@ function initLotto() {
 
   function generateTicket() {
     // Classic 3x9: 3 rows, 5 numbers per row, 1-3 per column
-    const grid = Array.from({ length: 3 }, () => Array(9).fill(null));
-    const colCounts = Array(9).fill(0);
+    const grid = Array.from({ length: 3 }, () => Array(10).fill(null));
+    const colCounts = Array(10).fill(0);
     for (let r = 0; r < 3; r++) {
       const cols = [0,1,2,3,4,5,6,7,8].sort(() => Math.random() - 0.5).slice(0, 5);
       cols.forEach(c => { grid[r][c] = -1; colCounts[c]++; });
@@ -2200,6 +2212,226 @@ function initMortalKombat() {
     window.removeEventListener('keydown', onKd);
     window.removeEventListener('keyup', onKu);
   };
+}
+
+
+// =========================================================================
+// GAME 10: RUSSIAN ROULETTE (6-Chamber Revolver, Solo / AI Dealer / 2P)
+// =========================================================================
+function initRoulette() {
+  const ctrl = document.getElementById('stageControls');
+  const body = document.getElementById('gameBody');
+  ctrl.innerHTML = `<button class="btn-primary" id="rrReloadBtn">🔃 ${t('newGame')}</button>`;
+
+  body.innerHTML = `
+    <div class="rr-flash" id="rrFlash"></div>
+    <div class="rr-grid">
+      <div class="rr-card">
+        <select id="rrMode" class="glass-select">
+          <option value="solo">${t('rr_solo')}</option>
+          <option value="bot">${t('rr_bot')}</option>
+          <option value="pvp">${t('rr_pvp')}</option>
+        </select>
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:6px;">
+            <span>${t('rr_bullets')}</span><strong id="rrBVal">1 / 6</strong>
+          </div>
+          <div class="rr-bullets" id="rrBullets">
+            <button class="rr-bopt active" data-b="1">1</button>
+            <button class="rr-bopt" data-b="2">2</button>
+            <button class="rr-bopt" data-b="3">3</button>
+            <button class="rr-bopt" data-b="4">4</button>
+            <button class="rr-bopt" data-b="5">5</button>
+          </div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:0.8rem;">
+            <span>${t('rr_risk')}</span><strong id="rrRisk">16.7%</strong>
+          </div>
+          <div class="rr-risk-bar"><div class="rr-risk-fill" id="rrRiskBar" style="width:16.7%"></div></div>
+        </div>
+        <div class="rr-stats-mini">
+          <div><strong id="rrStreak">0</strong><span>${t('rr_streak')}</span></div>
+          <div><strong id="rrBest">0</strong><span>${t('rr_best')}</span></div>
+        </div>
+      </div>
+
+      <div class="rr-card rr-center" id="rrStage">
+        <div class="card-badge" id="rrTurn">${t('rr_solo')}</div>
+        <div class="rr-pin">${t('rr_pin')} ▼</div>
+        <div class="rr-cylinder-outer">
+          <div class="rr-wheel" id="rrWheel">
+            ${[0,1,2,3,4,5].map(i => `<div class="rr-chamber" data-ci="${i}" style="--ang:${i*60}deg">${i+1}</div>`).join('')}
+            <div class="rr-axis"></div>
+          </div>
+        </div>
+        <div class="status-bar" id="rrStatus" style="width:100%;font-size:0.84rem;">${t('rr_ready')}</div>
+        <div class="rr-actions">
+          <button class="btn-secondary" id="rrSpinBtn">${t('rr_spin')}</button>
+          <button class="rr-btn-fire" id="rrFireBtn">${t('rr_fire')}</button>
+        </div>
+      </div>
+
+      <div class="rr-card">
+        <div style="font-weight:700;font-size:0.88rem;">${t('rr_log')}</div>
+        <ul class="rr-log" id="rrLog"></ul>
+      </div>
+    </div>
+    <details class="rules-box"><summary>${t('rules')}</summary><p>${t('r_roulette')}</p></details>
+  `;
+
+  let mode = 'solo', bullets = 1, chambers = [], checked = [], curIdx = 0, angle = 0;
+  let over = false, busy = false, turn = 'p1', streak = 0, best = safeGet('rgh_rr_best', 0);
+  const timers = [];
+  const later = (fn, ms) => { const id = setTimeout(fn, ms); timers.push(id); };
+  const chamberEls = Array.from(body.querySelectorAll('.rr-chamber'));
+
+  function playSpinSfx() {
+    if (!AudioEngine.sfxEnabled) return;
+    for (let i = 0; i < 6; i++) later(() => AudioEngine.tone(860 - i * 45, 0.03, 'triangle', 0.05), i * 55);
+  }
+  function playClickSfx() { AudioEngine.tone(1250, 0.04, 'triangle', 0.07); }
+  function playShotSfx() { AudioEngine.boom(); AudioEngine.tone(75, 0.25, 'sawtooth', 0.14); }
+
+  function addLog(cls, text) {
+    const ul = document.getElementById('rrLog');
+    if (!ul) return;
+    const li = document.createElement('li');
+    li.className = cls;
+    li.textContent = `[${new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })}] ${text}`;
+    ul.prepend(li);
+  }
+
+  function calcRisk() {
+    const left = checked.filter(c => !c).length;
+    return left ? (bullets / left) * 100 : 0;
+  }
+
+  function updateUI() {
+    document.getElementById('rrBVal').textContent = `${bullets} / 6`;
+    const risk = over ? 0 : calcRisk();
+    document.getElementById('rrRisk').textContent = `${risk.toFixed(1)}%`;
+    document.getElementById('rrRiskBar').style.width = `${Math.min(100, risk)}%`;
+    document.getElementById('rrStreak').textContent = String(streak);
+    document.getElementById('rrBest').textContent = String(best);
+    const turnLbl = mode === 'solo' ? t('rr_solo') : mode === 'bot' ? (turn === 'bot' ? t('rr_bot') : t('yourTurn')) : (turn === 'p1' ? 'P1' : 'P2');
+    document.getElementById('rrTurn').textContent = turnLbl;
+    const dis = over || busy || turn === 'bot';
+    document.getElementById('rrSpinBtn').disabled = dis;
+    document.getElementById('rrFireBtn').disabled = dis;
+  }
+
+  function spinTo(target, extra = 2) {
+    curIdx = ((target % 6) + 6) % 6;
+    const tMod = (360 - curIdx * 60) % 360;
+    const cMod = ((angle % 360) + 360) % 360;
+    let delta = tMod - cMod;
+    if (delta <= 0) delta += 360;
+    angle += extra * 360 + delta;
+    document.getElementById('rrWheel').style.transform = `rotate(${angle}deg)`;
+  }
+
+  function newRound() {
+    over = false; busy = false; turn = 'p1';
+    chambers = [false, false, false, false, false, false];
+    checked = [false, false, false, false, false, false];
+    let p = 0;
+    while (p < bullets) { const i = Math.floor(Math.random() * 6); if (!chambers[i]) { chambers[i] = true; p++; } }
+    chamberEls.forEach(el => el.classList.remove('empty', 'live', 'boom'));
+    spinTo(Math.floor(Math.random() * 6), 2);
+    document.getElementById('rrStatus').textContent = t('rr_ready');
+    addLog('info', `${t('newGame')} (${bullets}/6)`);
+    updateUI();
+  }
+
+  function doSpin() {
+    if (over || busy) return;
+    busy = true; updateUI(); playSpinSfx();
+    checked = [false, false, false, false, false, false];
+    chamberEls.forEach(el => el.classList.remove('empty'));
+    spinTo(Math.floor(Math.random() * 6), 3);
+    later(() => {
+      addLog('info', t('rr_spin'));
+      busy = false; updateUI();
+    }, 620);
+  }
+
+  function doFire() {
+    if (over || busy) return;
+    busy = true; updateUI();
+    const idx = curIdx;
+    if (chambers[idx]) {
+      playShotSfx();
+      chamberEls[idx].classList.add('boom');
+      chambers.forEach((b, i) => { if (b && i !== idx) chamberEls[i].classList.add('live'); });
+      const fl = document.getElementById('rrFlash');
+      if (fl) { fl.classList.add('active'); later(() => fl.classList.remove('active'), 220); }
+      applyShake(document.getElementById('rrStage'));
+      over = true; busy = false;
+      if (turn === 'bot') {
+        streak++; if (streak > best) { best = streak; safeSet('rgh_rr_best', best); recordScore('roulette', best, `${best} ${t('rr_streak')}`); }
+      } else { streak = 0; }
+      document.getElementById('rrStatus').textContent = `${t('rr_boom')} (#${idx + 1})`;
+      addLog('boom', `#${idx + 1} — ${t('rr_boom')}`);
+      updateUI();
+    } else {
+      playClickSfx();
+      checked[idx] = true;
+      chamberEls[idx].classList.add('empty');
+      if (turn !== 'bot') {
+        streak++;
+        if (streak > best) { best = streak; safeSet('rgh_rr_best', best); recordScore('roulette', best, `${best} ${t('rr_streak')}`); }
+      }
+      document.getElementById('rrStatus').textContent = `${t('rr_safe')} (#${idx + 1})`;
+      addLog('safe', `#${idx + 1} — ${t('rr_safe')}`);
+
+      if (!chambers.some((b, i) => !b && !checked[i])) {
+        chambers.forEach((b, i) => { if (b) chamberEls[i].classList.add('live'); });
+        over = true; busy = false; AudioEngine.win();
+        document.getElementById('rrStatus').textContent = t('rr_clear');
+        updateUI(); return;
+      }
+
+      later(() => {
+        curIdx = (curIdx + 1) % 6;
+        angle -= 60;
+        document.getElementById('rrWheel').style.transform = `rotate(${angle}deg)`;
+        if (mode === 'solo') { busy = false; updateUI(); }
+        else if (mode === 'pvp') { turn = turn === 'p1' ? 'p2' : 'p1'; busy = false; updateUI(); }
+        else if (mode === 'bot') {
+          if (turn === 'p1') {
+            turn = 'bot'; updateUI();
+            later(() => {
+              if (over) return;
+              if (calcRisk() > 45 && Math.random() < 0.5) {
+                playSpinSfx();
+                checked = [false, false, false, false, false, false];
+                chamberEls.forEach(el => el.classList.remove('empty'));
+                spinTo(Math.floor(Math.random() * 6), 2);
+                later(() => { busy = false; doFire(); }, 650);
+              } else { busy = false; doFire(); }
+            }, 850);
+          } else { turn = 'p1'; busy = false; updateUI(); }
+        }
+      }, 420);
+    }
+  }
+
+  document.getElementById('rrSpinBtn').onclick = doSpin;
+  document.getElementById('rrFireBtn').onclick = doFire;
+  document.getElementById('rrReloadBtn').onclick = newRound;
+  document.getElementById('rrMode').onchange = e => { mode = e.target.value; newRound(); };
+  document.getElementById('rrBullets').onclick = e => {
+    const btn = e.target.closest('.rr-bopt');
+    if (!btn) return;
+    bullets = Number(btn.dataset.b);
+    body.querySelectorAll('.rr-bopt').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    newRound();
+  };
+
+  newRound();
+  return () => { timers.forEach(clearTimeout); };
 }
 
 // =========================================================================
