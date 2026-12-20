@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-accent="cyan">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Game Hub — macOS Liquid Glass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Russo+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="glass-panel hub-header">
+      <div class="brand-group" id="brandHomeBtn">
+        <div class="brand-logo">🕹️</div>
+        <div>
+          <div class="brand-title">Retro Game Hub</div>
+          <div class="brand-sub" data-i18n="subtitle">macOS Liquid Glass Edition</div>
+        </div>
+      </div>
+
+      <div class="clock-widget">
+        <span id="clockTime">00:00:00</span>
+        <span class="clock-date" id="clockDate">--.--.----</span>
+      </div>
+
+      <div class="header-controls">
+        <button class="icon-btn" id="btnLeaderboard" title="Leaderboard">🏆</button>
+        <button class="icon-btn" id="btnMusic" title="BGM">🎵</button>
+        <button class="icon-btn active" id="btnAnim" title="Animations">✨</button>
+        <button class="icon-btn active" id="btnSound" title="SFX">🔊</button>
+        <button class="icon-btn" id="btnTheme" title="Theme">🌙</button>
+
+        <div class="dropdown-wrap">
+          <button class="icon-btn" id="btnAccent" title="Accent Color">🎨</button>
+          <div class="dropdown-menu" id="accentMenu">
+            <div class="accent-grid" id="accentGrid"></div>
+          </div>
+        </div>
+
+        <div class="dropdown-wrap">
+          <button class="pill-btn" id="btnLang">🌐 <span id="curLangCode">RU</span></button>
+          <div class="dropdown-menu" id="langMenu"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hub View -->
+    <main class="hub-view" id="hubView">
+      <section class="glass-panel hub-toolbar">
+        <div class="filter-pills">
+          <button class="pill-btn active" data-filter="all" data-i18n="filterAll">Все игры (9)</button>
+          <button class="pill-btn" data-filter="fav" data-i18n="filterFav">Избранное ⭐</button>
+          <button class="pill-btn" data-filter="arcade" data-i18n="filterArcade">Аркады</button>
+          <button class="pill-btn" data-filter="board" data-i18n="filterBoard">Настольные</button>
+        </div>
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="gameSearch" data-i18n-placeholder="searchPlaceholder" placeholder="Поиск игры..." />
+        </div>
+      </section>
+
+      <section class="games-grid" id="gamesGrid" style="margin-top: 16px;"></section>
+    </main>
+
+    <!-- Game Stage View -->
+    <section class="glass-panel game-stage" id="gameStage">
+      <div class="stage-header">
+        <div class="stage-title-wrap">
+          <button class="btn-secondary" id="btnBackHub">← <span data-i18n="backToHub">В хаб</span></button>
+          <h2 class="stage-title" id="stageTitle">Game</h2>
+        </div>
+        <div class="stage-controls" id="stageControls"></div>
+      </div>
+      <div class="game-body" id="gameBody"></div>
+    </section>
+  </div>
+
+  <!-- Leaderboard Modal -->
+  <div class="modal-backdrop" id="lbModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 data-i18n="leaderboardTitle">🏆 Таблица рекордов</h3>
+        <button class="icon-btn" id="btnCloseLb">✕</button>
+      </div>
+      <div class="lb-tabs" id="lbTabs"></div>
+      <div class="lb-list" id="lbList"></div>
+      <div style="display:flex; justify-content:flex-end;">
+        <button class="btn-secondary" id="btnResetLb" data-i18n="resetScores">Сбросить рекорды</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
